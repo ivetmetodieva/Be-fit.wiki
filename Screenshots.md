@@ -1,9 +1,4 @@
 
-***
-
-##Logo
-
-![](https://cloud.githubusercontent.com/assets/20361293/19420758/f33a70e0-93fa-11e6-935c-6d6b981f2334.png)
 
 ##Login 
 
